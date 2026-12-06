@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LOOM LANE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <a class="logo" href="#home">LOOM LANE
+
+    </a>
+    <nav>
+        <a href="#home">Rail</a>
+        <a href="#shop">Shop</a>
+    </nav>
+    <button class="bagbtn" id="bagbtn">Bag 
+        <b id="cnt">0</b>
+    </button>
+</header>
+<div id="home">
+    
+    <section class="hero">
+        <h1>Hung, not <em>shelved.</em></h1>
+        <p>Hover to pause and move the package. Click to resize,
+             or drag and drop a package into the bag.</p>
+            </section>
+<div class="railwrap" id="rail">
+    
+    <div class="bar">
+
+    </div>
+    
+    <div class="track" id="track">
+
+    </div>
+<button class="edge l" id="el" aria-label="Back">←</button>
+<button class="edge r" id="er" aria-label="Forward">→</button>
+</div>
+<div class="cap" id="cap">
+
+</div>
+<div style="padding:10px 20px 50px">
+    
+    <a class="cta ready" href="#shop" style="display:inline-block;
+    width:auto;
+    padding:12px 28px;
+    text-decoration:none"
+    >Shop all pieces</a>
+</div>
+</div>
+<div id="shop" hidden>
+
+</div>
+<div id="prod" hidden>
+
+</div>
+<div id="bagv" hidden>
+</div>
+<footer>
+    
+    <span class="logo">LOOM LANE</span>
+</footer>
+<div class="zone" id="zone">Drop in bag</div>
+<div class="ov" id="ov" hidden>
+    <div class="sheet" id="sheet">
+
+    </div>
+</div>
+<div class="toast" id="toast">
+
+
+</div>
+
+<script src="data.js"></script>
+<script src="helpers.js"></script>
+<script src="rail.js"></script>
+<script src="cart.js"></script>
+<script src="shop.js"></script>
+<script src="product.js"></script>
+<script src="bag.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
